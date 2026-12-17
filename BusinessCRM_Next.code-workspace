@@ -1,0 +1,13 @@
+{
+  "folders": [{"path": ".", "name": "BusinessCRM Next · Clean product"}],
+  "settings": {
+    "files.exclude": {".runtime": true, "vendor": true, "node_modules": true},
+    "search.exclude": {".runtime": true, "vendor": true, "node_modules": true, "public/build": true, "storage": true},
+    "editor.formatOnSave": true
+  },
+  "tasks": {"version":"2.0.0","tasks":[
+    {"label":"CRM: build","type":"shell","command":"powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1","problemMatcher":[]},
+    {"label":"CRM: tests","type":"shell","command":"powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test.ps1","problemMatcher":[]},
+    {"label":"CRM: start","type":"shell","command":"powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start.ps1","problemMatcher":[]}
+  ]}
+}

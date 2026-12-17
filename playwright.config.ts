@@ -1,0 +1,2 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'./tests/browser',workers:1,timeout:90000,expect:{timeout:10000},reporter:[['list'],['json',{outputFile:'test-results/browser-report.json'}]],use:{headless:true,actionTimeout:15000,viewport:{width:1440,height:1000},launchOptions:{executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--disable-gpu','--disable-software-rasterizer']},screenshot:'only-on-failure',trace:'retain-on-failure'},outputDir:'test-results/browser-artifacts'});

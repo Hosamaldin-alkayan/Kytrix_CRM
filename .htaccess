@@ -1,0 +1,2 @@
+# Apache must never serve application source, dependencies, runtime or secrets.
+Require all denied
